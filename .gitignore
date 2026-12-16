@@ -1,0 +1,11 @@
+# 第三方原作文件（不属于本项目，仅本地参考）
+src/saltline-original.html
+src/game.min.js
+
+# 构建中间产物（可用 tools/ 重新生成）
+dist/game.min.js
+dist/saltline.html
+
+node_modules/
+.shots/
+*.log
